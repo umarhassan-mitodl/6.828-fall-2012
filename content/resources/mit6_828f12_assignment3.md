@@ -1,0 +1,21 @@
+---
+content_type: resource
+description: This file contains the information regarding Operating System Engineering,
+  Assignment 3.
+file: /courses/6-828-operating-system-engineering-fall-2012/a85c374f571e928025924ddcb15aa777_MIT6_828F12_assignment3.pdf
+file_size: 508199
+file_type: application/pdf
+hide_download: true
+hide_download_original: null
+learning_resource_types:
+- Assignments
+license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+ocw_type: OCWFile
+parent_title: Assignments
+parent_type: CourseSection
+parent_uid: 5c0abeee-30e6-0852-4196-56de079fa913
+resourcetype: Document
+title: Operating System Engineering, Assignment 3
+uid: a85c374f-571e-9280-2592-4ddcb15aa777
+---
+This file contains the information regarding Operating System Engineering, Assignment 3.
